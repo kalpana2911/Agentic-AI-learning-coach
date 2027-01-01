@@ -1,0 +1,29 @@
+# ==============================================================================
+# Docker Compose for Agentic AI Personalized Learning & Skill-Gap Coach
+# ==============================================================================
+
+version: '3.8'
+
+services:
+  agentic-learning-coach:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: agentic_learning_coach_app
+    ports:
+      - "8501:8501"
+    environment:
+      # Inject credentials securely from host environment or .env file
+      - OPENROUTER_API_KEY=${OPENROUTER_API_KEY}
+      - OPENROUTER_MODEL=${OPENROUTER_MODEL:-openai/gpt-4o-mini}
+      - PYTHONUNBUFFERED=1
+    volumes:
+      # Persist SQLite learner progress and evaluation data on the host filesystem
+      - ./database:/app/database
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8501/_stcore/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s

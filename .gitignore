@@ -1,0 +1,36 @@
+# Environments & Secrets
+.env
+.env.*
+*.env
+*.local
+.streamlit/secrets.toml
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# SQLite Runtime Databases (Ephemeral runtime files)
+*.db
+*.sqlite
+*.sqlite3
+database/*.db
+
+# OS & IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Scratch & Logs
+scratch/
+*.log

@@ -1,0 +1,1624 @@
+[
+  {
+    "course_id": "dl-ai-agents-langgraph",
+    "title": "AI Agents in LangGraph",
+    "platform": "DeepLearning.AI",
+    "skill": "LangGraph",
+    "category": "Core AI",
+    "description": "Build controllable, production-ready AI agents using cyclical state graphs, persistent state, human-in-the-loop validation, and multi-agent systems.",
+    "difficulty": "Intermediate",
+    "duration_hours": 2.5,
+    "is_free": true,
+    "url": "https://www.deeplearning.ai/short-courses/ai-agents-in-langgraph/",
+    "rating": 4.9,
+    "prerequisites": [
+      "Python",
+      "Large Language Models"
+    ],
+    "additional_skills": [
+      "Multi-Agent Systems",
+      "Python"
+    ]
+  },
+  {
+    "course_id": "dl-adv-rag-eval",
+    "title": "Building and Evaluating Advanced RAG Applications",
+    "platform": "DeepLearning.AI",
+    "skill": "RAG Systems",
+    "category": "Core AI",
+    "description": "Master dense retrieval architectures, sentence-window retrieval, auto-merging hierarchical chunks, and TruLens evaluation for robust retrieval systems.",
+    "difficulty": "Intermediate",
+    "duration_hours": 3.0,
+    "is_free": true,
+    "url": "https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/",
+    "rating": 4.9,
+    "prerequisites": [
+      "Python",
+      "Vector Databases"
+    ],
+    "additional_skills": [
+      "Vector Databases",
+      "LLM Evaluation"
+    ]
+  },
+  {
+    "course_id": "dl-prompt-engineering-dev",
+    "title": "ChatGPT Prompt Engineering for Developers",
+    "platform": "DeepLearning.AI",
+    "skill": "Prompt Engineering",
+    "category": "Core AI",
+    "description": "Learn systematic prompt engineering principles, few-shot prompting, chain-of-thought elicitation, structured JSON generation, and iterative testing.",
+    "difficulty": "Beginner",
+    "duration_hours": 1.5,
+    "is_free": true,
+    "url": "https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/",
+    "rating": 4.9,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "Large Language Models"
+    ]
+  },
+  {
+    "course_id": "coursera-genai-llms",
+    "title": "Generative AI with Large Language Models",
+    "platform": "Coursera",
+    "skill": "Large Language Models",
+    "category": "Core AI",
+    "description": "AWS and DeepLearning.AI comprehensive GenAI lifecycle: transformer architectures, pre-training, instruction fine-tuning, PEFT/LoRA, RLHF, and deployment.",
+    "difficulty": "Intermediate",
+    "duration_hours": 16.0,
+    "is_free": false,
+    "url": "https://www.coursera.org/learn/generative-ai-with-llms",
+    "rating": 4.8,
+    "prerequisites": [
+      "Python",
+      "Deep Learning"
+    ],
+    "additional_skills": [
+      "Fine-Tuning & Quantization",
+      "Prompt Engineering"
+    ]
+  },
+  {
+    "course_id": "dl-vector-databases",
+    "title": "Vector Databases: From Embeddings to Applications",
+    "platform": "DeepLearning.AI",
+    "skill": "Vector Databases",
+    "category": "Core AI",
+    "description": "Understand dense vector representations, distance metrics (cosine, dot product), approximate nearest neighbor (ANN) search, and hybrid vector search.",
+    "difficulty": "Beginner",
+    "duration_hours": 2.5,
+    "is_free": true,
+    "url": "https://www.deeplearning.ai/short-courses/vector-databases-embeddings-applications/",
+    "rating": 4.8,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "RAG Systems"
+    ]
+  },
+  {
+    "course_id": "dl-multi-agent-crewai",
+    "title": "Multi AI Agent Systems with crewAI",
+    "platform": "DeepLearning.AI",
+    "skill": "Multi-Agent Systems",
+    "category": "Core AI",
+    "description": "Architect autonomous multi-agent systems, agent role-playing, inter-agent delegation, shared memory states, and automated execution workflows.",
+    "difficulty": "Intermediate",
+    "duration_hours": 2.0,
+    "is_free": true,
+    "url": "https://www.deeplearning.ai/short-courses/multi-ai-agent-systems-with-crewai/",
+    "rating": 4.8,
+    "prerequisites": [
+      "Python",
+      "Large Language Models"
+    ],
+    "additional_skills": [
+      "LangGraph",
+      "Prompt Engineering"
+    ]
+  },
+  {
+    "course_id": "hf-llm-fine-tuning",
+    "title": "Hugging Face LLM Fine-Tuning & NLP Course",
+    "platform": "Hugging Face",
+    "skill": "Fine-Tuning & Quantization",
+    "category": "Core AI",
+    "description": "Fine-tune Transformer architectures with PyTorch, Hugging Face Transformers, TRL, PEFT, and 4-bit/8-bit bitsandbytes quantization techniques.",
+    "difficulty": "Advanced",
+    "duration_hours": 10.0,
+    "is_free": true,
+    "url": "https://huggingface.co/learn/nlp-course/chapter1/1",
+    "rating": 4.9,
+    "prerequisites": [
+      "Python",
+      "PyTorch",
+      "Deep Learning"
+    ],
+    "additional_skills": [
+      "Large Language Models",
+      "PyTorch"
+    ]
+  },
+  {
+    "course_id": "dl-eval-debug-genai",
+    "title": "Evaluating & Debugging Generative AI Models",
+    "platform": "DeepLearning.AI",
+    "skill": "LLM Evaluation",
+    "category": "Core AI",
+    "description": "Instrument generative AI workflows, evaluate hallucination rates, monitor latency and cost, and build automated regression testing benchmarks.",
+    "difficulty": "Intermediate",
+    "duration_hours": 2.0,
+    "is_free": true,
+    "url": "https://www.deeplearning.ai/short-courses/evaluating-debugging-generative-ai/",
+    "rating": 4.7,
+    "prerequisites": [
+      "Python",
+      "Large Language Models"
+    ],
+    "additional_skills": [
+      "RAG Systems",
+      "Prompt Engineering"
+    ]
+  },
+  {
+    "course_id": "fcc-docker-devs",
+    "title": "Docker for Developers & Data Scientists",
+    "platform": "freeCodeCamp",
+    "skill": "Docker",
+    "category": "Backend & DevOps",
+    "description": "Containerize backend services and AI pipelines. Create optimized multi-stage Dockerfiles, Docker Compose files, networking, and production volume mounts.",
+    "difficulty": "Beginner",
+    "duration_hours": 3.0,
+    "is_free": true,
+    "url": "https://www.freecodecamp.org/news/learn-docker-containers/",
+    "rating": 4.8,
+    "prerequisites": [
+      "Git"
+    ],
+    "additional_skills": [
+      "Backend Developer",
+      "Model Deployment"
+    ]
+  },
+  {
+    "course_id": "coursera-python-specialization",
+    "title": "Python for Everybody Specialization",
+    "platform": "Coursera",
+    "skill": "Python",
+    "category": "Foundational Programming",
+    "description": "Comprehensive introduction to Python programming: control structures, data structures, networked application interfaces, database access, and data analysis.",
+    "difficulty": "Beginner",
+    "duration_hours": 24.0,
+    "is_free": false,
+    "url": "https://www.coursera.org/specializations/python",
+    "rating": 4.8,
+    "prerequisites": [],
+    "additional_skills": [
+      "SQL"
+    ]
+  },
+  {
+    "course_id": "fcc-scientific-python",
+    "title": "Scientific Computing with Python",
+    "platform": "freeCodeCamp",
+    "skill": "Python",
+    "category": "Foundational Programming",
+    "description": "Deep dive into object-oriented Python, algorithms, time complexity, and scientific computing problem solving with hands-on projects.",
+    "difficulty": "Intermediate",
+    "duration_hours": 15.0,
+    "is_free": true,
+    "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/",
+    "rating": 4.9,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "Data Structures & Algorithms"
+    ]
+  },
+  {
+    "course_id": "fcc-sql-relational",
+    "title": "Relational Database Design and SQL",
+    "platform": "freeCodeCamp",
+    "skill": "SQL",
+    "category": "Data Engineering",
+    "description": "Master SQL query syntax: joins, groupings, window functions, recursive CTEs, indexing strategies, and database normalization principles.",
+    "difficulty": "Beginner",
+    "duration_hours": 8.0,
+    "is_free": true,
+    "url": "https://www.freecodecamp.org/news/learn-sql-queries-database-course/",
+    "rating": 4.9,
+    "prerequisites": [],
+    "additional_skills": [
+      "Database Design",
+      "Data Modeling"
+    ]
+  },
+  {
+    "course_id": "coursera-apache-spark",
+    "title": "Distributed Computing with Apache Spark",
+    "platform": "Coursera",
+    "skill": "Apache Spark",
+    "category": "Data Engineering",
+    "description": "Build high-throughput distributed data pipelines using PySpark DataFrames, Spark SQL, partitioned shuffles, lazy evaluation, and caching optimizations.",
+    "difficulty": "Intermediate",
+    "duration_hours": 14.0,
+    "is_free": false,
+    "url": "https://www.coursera.org/learn/spark-distributed-computing",
+    "rating": 4.7,
+    "prerequisites": [
+      "Python",
+      "SQL"
+    ],
+    "additional_skills": [
+      "ETL",
+      "Data Warehousing"
+    ]
+  },
+  {
+    "course_id": "coursera-etl-pipelines",
+    "title": "Data Engineering Foundations & ETL Pipelines",
+    "platform": "Coursera",
+    "skill": "ETL",
+    "category": "Data Engineering",
+    "description": "Design and implement production-grade Extract, Transform, Load (ETL) and ELT pipelines, schema evolution, batch processing, and pipeline monitoring.",
+    "difficulty": "Beginner",
+    "duration_hours": 18.0,
+    "is_free": false,
+    "url": "https://www.coursera.org/specializations/data-engineering-foundations",
+    "rating": 4.7,
+    "prerequisites": [
+      "Python",
+      "SQL"
+    ],
+    "additional_skills": [
+      "Data Modeling",
+      "Apache Spark"
+    ]
+  },
+  {
+    "course_id": "coursera-data-modeling",
+    "title": "Data Modeling and Relational Database Design",
+    "platform": "Coursera",
+    "skill": "Data Modeling",
+    "category": "Data Engineering",
+    "description": "Master conceptual, logical, and physical data modeling, normalization (1NF-3NF), star and snowflake dimensional warehouse schemas, and Data Vault.",
+    "difficulty": "Intermediate",
+    "duration_hours": 12.0,
+    "is_free": false,
+    "url": "https://www.coursera.org/learn/data-modeling",
+    "rating": 4.8,
+    "prerequisites": [
+      "SQL"
+    ],
+    "additional_skills": [
+      "Database Design",
+      "Data Warehousing"
+    ]
+  },
+  {
+    "course_id": "google-bigquery-dwh",
+    "title": "Modern Data Warehousing with Google BigQuery",
+    "platform": "Google Cloud Skills Boost",
+    "skill": "Data Warehousing",
+    "category": "Data Engineering",
+    "description": "Architect modern cloud data warehouses with Google Cloud BigQuery, columnar storage, table partitioning, clustering, and materialized views.",
+    "difficulty": "Intermediate",
+    "duration_hours": 10.0,
+    "is_free": true,
+    "url": "https://www.cloudskillsboost.google/course_templates/14",
+    "rating": 4.8,
+    "prerequisites": [
+      "SQL"
+    ],
+    "additional_skills": [
+      "ETL",
+      "SQL"
+    ]
+  },
+  {
+    "course_id": "udemy-apache-airflow",
+    "title": "Apache Airflow: The Hands-On Complete Guide",
+    "platform": "Udemy",
+    "skill": "Airflow",
+    "category": "Data Engineering",
+    "description": "Production workflow orchestration using Directed Acyclic Graphs (DAGs), dynamic task mapping, custom operators, sensors, and Celery/Kubernetes executors.",
+    "difficulty": "Intermediate",
+    "duration_hours": 11.0,
+    "is_free": false,
+    "url": "https://www.udemy.com/course/the-complete-hands-on-course-to-master-apache-airflow/",
+    "rating": 4.7,
+    "prerequisites": [
+      "Python",
+      "Docker"
+    ],
+    "additional_skills": [
+      "ETL",
+      "Docker"
+    ]
+  },
+  {
+    "course_id": "udemy-apache-kafka",
+    "title": "Apache Kafka for Beginners",
+    "platform": "Udemy",
+    "skill": "Kafka",
+    "category": "Data Engineering",
+    "description": "Event-driven architecture and real-time streaming: topic partitioning, consumer groups, offsets, Kafka Connect, Schema Registry, and stream processing.",
+    "difficulty": "Intermediate",
+    "duration_hours": 8.5,
+    "is_free": false,
+    "url": "https://www.udemy.com/course/apache-kafka/",
+    "rating": 4.7,
+    "prerequisites": [
+      "Python",
+      "Java"
+    ],
+    "additional_skills": [
+      "ETL",
+      "Backend Developer"
+    ]
+  },
+  {
+    "course_id": "coursera-deep-learning-spec",
+    "title": "Deep Learning Specialization",
+    "platform": "Coursera",
+    "skill": "Deep Learning",
+    "category": "Machine Learning",
+    "description": "Andrew Ng's foundational deep learning series: Neural Networks, Convolutional Networks (CNNs), Sequence Models (RNNs/Transformers), and optimization.",
+    "difficulty": "Intermediate",
+    "duration_hours": 40.0,
+    "is_free": false,
+    "url": "https://www.coursera.org/specializations/deep-learning",
+    "rating": 4.9,
+    "prerequisites": [
+      "Python",
+      "Linear Algebra & Statistics"
+    ],
+    "additional_skills": [
+      "PyTorch",
+      "Machine Learning Algorithms"
+    ]
+  },
+  {
+    "course_id": "coursera-ml-specialization",
+    "title": "Machine Learning Specialization",
+    "platform": "Coursera",
+    "skill": "Machine Learning Algorithms",
+    "category": "Machine Learning",
+    "description": "Stanford & DeepLearning.AI core ML: Supervised learning (linear/logistic regression, decision trees, random forests, XGBoost) and unsupervised learning.",
+    "difficulty": "Beginner",
+    "duration_hours": 32.0,
+    "is_free": false,
+    "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+    "rating": 4.9,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "Linear Algebra & Statistics",
+      "Deep Learning"
+    ]
+  },
+  {
+    "course_id": "fcc-pytorch-deeplearning",
+    "title": "PyTorch for Deep Learning Bootcamp",
+    "platform": "freeCodeCamp",
+    "skill": "PyTorch",
+    "category": "Machine Learning",
+    "description": "Learn PyTorch from tensors and autograd to custom neural network architectures, loss functions, optimizers, and computer vision classification.",
+    "difficulty": "Intermediate",
+    "duration_hours": 24.0,
+    "is_free": true,
+    "url": "https://www.freecodecamp.org/news/learn-pytorch-for-deep-learning-in-day/",
+    "rating": 4.9,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "Deep Learning",
+      "Machine Learning Algorithms"
+    ]
+  },
+  {
+    "course_id": "coursera-mlops-specialization",
+    "title": "Machine Learning Engineering for Production (MLOps)",
+    "platform": "Coursera",
+    "skill": "Model Deployment",
+    "category": "Machine Learning",
+    "description": "Design end-to-end ML production pipelines: continuous training, model registries, serving REST endpoints via FastAPI/Triton, drift detection, and monitoring.",
+    "difficulty": "Advanced",
+    "duration_hours": 20.0,
+    "is_free": false,
+    "url": "https://www.coursera.org/specializations/machine-learning-engineering-for-production-mlops",
+    "rating": 4.8,
+    "prerequisites": [
+      "Python",
+      "Docker",
+      "Machine Learning Algorithms"
+    ],
+    "additional_skills": [
+      "Docker",
+      "REST APIs"
+    ]
+  },
+  {
+    "course_id": "coursera-math-ml",
+    "title": "Mathematics for Machine Learning Specialization",
+    "platform": "Coursera",
+    "skill": "Linear Algebra & Statistics",
+    "category": "Machine Learning",
+    "description": "Imperial College London math for data science: vector spaces, eigenvalues, eigenvectors, PCA, multivariate calculus, and probability distributions.",
+    "difficulty": "Intermediate",
+    "duration_hours": 20.0,
+    "is_free": false,
+    "url": "https://www.coursera.org/specializations/mathematics-machine-learning",
+    "rating": 4.7,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "Machine Learning Algorithms"
+    ]
+  },
+  {
+    "course_id": "coursera-tableau-spec",
+    "title": "Data Visualization with Tableau Specialization",
+    "platform": "Coursera",
+    "skill": "Tableau",
+    "category": "Analytics",
+    "description": "Design interactive business dashboards, visual storytelling, calculated fields, LOD expressions, and executive reporting in Tableau.",
+    "difficulty": "Beginner",
+    "duration_hours": 14.0,
+    "is_free": false,
+    "url": "https://www.coursera.org/specializations/data-visualization",
+    "rating": 4.7,
+    "prerequisites": [
+      "Excel"
+    ],
+    "additional_skills": [
+      "Data Visualization",
+      "Exploratory Data Analysis"
+    ]
+  },
+  {
+    "course_id": "ms-powerbi-analyst",
+    "title": "Microsoft Power BI Data Analyst Professional Certificate",
+    "platform": "Microsoft Learn",
+    "skill": "Power BI",
+    "category": "Analytics",
+    "description": "Prepare data with Power Query, design tabular relational models, write DAX measures, and publish secure interactive enterprise reports.",
+    "difficulty": "Intermediate",
+    "duration_hours": 25.0,
+    "is_free": true,
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/",
+    "rating": 4.8,
+    "prerequisites": [
+      "Excel",
+      "SQL"
+    ],
+    "additional_skills": [
+      "Data Modeling",
+      "Data Visualization"
+    ]
+  },
+  {
+    "course_id": "fcc-excel-analysts",
+    "title": "Advanced Excel for Data Analysts",
+    "platform": "freeCodeCamp",
+    "skill": "Excel",
+    "category": "Analytics",
+    "description": "Master Excel for analytics: advanced formulas (XLOOKUP, INDEX/MATCH), pivot tables, Power Query data cleaning, and statistical forecasting.",
+    "difficulty": "Beginner",
+    "duration_hours": 4.0,
+    "is_free": true,
+    "url": "https://www.freecodecamp.org/news/learn-excel-for-data-analysis/",
+    "rating": 4.8,
+    "prerequisites": [],
+    "additional_skills": [
+      "Exploratory Data Analysis"
+    ]
+  },
+  {
+    "course_id": "fcc-data-viz-python",
+    "title": "Data Visualization with Python & Seaborn",
+    "platform": "freeCodeCamp",
+    "skill": "Data Visualization",
+    "category": "Analytics",
+    "description": "Create compelling charts and statistical graphics using Matplotlib, Seaborn, and Plotly. Apply visual hierarchy and communication principles.",
+    "difficulty": "Beginner",
+    "duration_hours": 5.0,
+    "is_free": true,
+    "url": "https://www.freecodecamp.org/news/data-visualization-with-python-course/",
+    "rating": 4.8,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "Exploratory Data Analysis"
+    ]
+  },
+  {
+    "course_id": "coursera-eda-pandas",
+    "title": "Exploratory Data Analysis with Pandas & Python",
+    "platform": "Coursera",
+    "skill": "Exploratory Data Analysis",
+    "category": "Analytics",
+    "description": "Perform rigorous data profiling, handle null values and outliers, compute correlation matrices, and formulate hypothesis tests.",
+    "difficulty": "Beginner",
+    "duration_hours": 6.0,
+    "is_free": false,
+    "url": "https://www.coursera.org/learn/exploratory-data-analysis-python",
+    "rating": 4.7,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "Data Visualization",
+      "SQL"
+    ]
+  },
+  {
+    "course_id": "fcc-fastapi-backend",
+    "title": "FastAPI - The Complete Course 2026",
+    "platform": "freeCodeCamp",
+    "skill": "REST APIs",
+    "category": "Backend & DevOps",
+    "description": "Build high-performance asynchronous REST APIs with FastAPI, Pydantic data schemas, SQLAlchemy ORM, JWT authentication, and automatic OpenAPI documentation.",
+    "difficulty": "Intermediate",
+    "duration_hours": 6.0,
+    "is_free": true,
+    "url": "https://www.freecodecamp.org/news/fastapi-course/",
+    "rating": 4.9,
+    "prerequisites": [
+      "Python",
+      "SQL"
+    ],
+    "additional_skills": [
+      "Database Design",
+      "Docker"
+    ]
+  },
+  {
+    "course_id": "fcc-dsa-python",
+    "title": "Data Structures and Algorithms in Python",
+    "platform": "freeCodeCamp",
+    "skill": "Data Structures & Algorithms",
+    "category": "Backend & DevOps",
+    "description": "Master core computational algorithms: dynamic programming, binary search trees, graph traversals (BFS/DFS), sorting algorithms, and Big-O notation.",
+    "difficulty": "Intermediate",
+    "duration_hours": 12.0,
+    "is_free": true,
+    "url": "https://www.freecodecamp.org/news/learn-data-structures-and-algorithms/",
+    "rating": 4.9,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "Python"
+    ]
+  },
+  {
+    "course_id": "coursera-db-design",
+    "title": "Database Design and Relational Architecture",
+    "platform": "Coursera",
+    "skill": "Database Design",
+    "category": "Backend & DevOps",
+    "description": "Relational architecture: schema design, foreign key constraints, indexes (B-trees, hash), query execution plans, transactions, and ACID isolation levels.",
+    "difficulty": "Intermediate",
+    "duration_hours": 10.0,
+    "is_free": false,
+    "url": "https://www.coursera.org/learn/database-design",
+    "rating": 4.7,
+    "prerequisites": [
+      "SQL"
+    ],
+    "additional_skills": [
+      "SQL",
+      "Data Modeling"
+    ]
+  },
+  {
+    "course_id": "fcc-microservices-python",
+    "title": "Building Microservices with Python and Docker",
+    "platform": "freeCodeCamp",
+    "skill": "Microservices",
+    "category": "Backend & DevOps",
+    "description": "Decompose monolithic applications into scalable microservices using Python, Docker containers, API Gateways, service discovery, and message brokers.",
+    "difficulty": "Advanced",
+    "duration_hours": 8.0,
+    "is_free": true,
+    "url": "https://www.freecodecamp.org/news/microservices-with-python/",
+    "rating": 4.8,
+    "prerequisites": [
+      "Python",
+      "Docker",
+      "REST APIs"
+    ],
+    "additional_skills": [
+      "Docker",
+      "REST APIs"
+    ]
+  },
+  {
+    "course_id": "fcc-git-github",
+    "title": "Git and GitHub for Beginners - Master Version Control",
+    "platform": "freeCodeCamp",
+    "skill": "Git",
+    "category": "Foundational Programming",
+    "description": "Master Git version control: repository initialization, commits, branching workflows, pull requests, resolving merge conflicts, rebase, and GitHub collaboration.",
+    "difficulty": "Beginner",
+    "duration_hours": 2.0,
+    "is_free": true,
+    "url": "https://www.freecodecamp.org/news/git-and-github-for-beginners/",
+    "rating": 4.9,
+    "prerequisites": [],
+    "additional_skills": [
+      "Backend Developer"
+    ]
+  },
+  {
+    "course_id": "udemy-ml-beginners-free",
+    "title": "Machine Learning for Beginners: A Quick Introduction",
+    "platform": "Udemy",
+    "skill": "Machine Learning Algorithms",
+    "category": "Machine Learning",
+    "description": "Learn foundational machine learning concepts, supervised vs unsupervised learning, regression, classification, and evaluating models with Scikit-Learn.",
+    "difficulty": "Beginner",
+    "duration_hours": 3.0,
+    "is_free": true,
+    "url": "https://www.udemy.com/course/machine-learning-for-beginners-quick-intro/",
+    "rating": 4.6,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "Python",
+      "Scikit-Learn"
+    ]
+  },
+  {
+    "course_id": "udemy-ds-ml-bootcamp",
+    "title": "Python for Data Science and Machine Learning Bootcamp",
+    "platform": "Udemy",
+    "skill": "Machine Learning Algorithms",
+    "category": "Machine Learning",
+    "description": "Comprehensive practical bootcamp covering NumPy, Pandas, Matplotlib, Seaborn, Scikit-Learn, Random Forests, Gradient Boosting, and neural networks.",
+    "difficulty": "Beginner",
+    "duration_hours": 25.0,
+    "is_free": false,
+    "url": "https://www.udemy.com/course/python-for-data-science-and-machine-learning-bootcamp/",
+    "rating": 4.8,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "Data Science",
+      "Python",
+      "Pandas"
+    ]
+  },
+  {
+    "course_id": "udemy-ml-a-z",
+    "title": "Machine Learning A-Z: AI, Python & R + ChatGPT Prize",
+    "platform": "Udemy",
+    "skill": "Machine Learning Algorithms",
+    "category": "Machine Learning",
+    "description": "Master Machine Learning on Python & R. Code robust ML algorithms, SVM, clustering, XGBoost, and dimensionality reduction.",
+    "difficulty": "Intermediate",
+    "duration_hours": 42.0,
+    "is_free": false,
+    "url": "https://www.udemy.com/course/machinelearning/",
+    "rating": 4.7,
+    "prerequisites": [
+      "Python",
+      "Linear Algebra & Statistics"
+    ],
+    "additional_skills": [
+      "Python",
+      "XGBoost",
+      "Scikit-Learn"
+    ]
+  },
+  {
+    "course_id": "udemy-pytorch-bootcamp",
+    "title": "PyTorch for Deep Learning Bootcamp",
+    "platform": "Udemy",
+    "skill": "Deep Learning",
+    "category": "Machine Learning",
+    "description": "Build computer vision CNNs, RNNs, and custom transformer models from scratch using PyTorch with practical GPU acceleration.",
+    "difficulty": "Intermediate",
+    "duration_hours": 18.0,
+    "is_free": false,
+    "url": "https://www.udemy.com/course/pytorch-for-deep-learning-bootcamp/",
+    "rating": 4.8,
+    "prerequisites": [
+      "Python",
+      "Linear Algebra & Statistics"
+    ],
+    "additional_skills": [
+      "PyTorch",
+      "Computer Vision"
+    ]
+  },
+  {
+    "course_id": "udemy-deploy-ml-models",
+    "title": "Deployment of Machine Learning Models",
+    "platform": "Udemy",
+    "skill": "Model Deployment",
+    "category": "Machine Learning",
+    "description": "Learn how to deploy machine learning models in production as microservices using FastAPI, Docker, and CI/CD pipelines.",
+    "difficulty": "Advanced",
+    "duration_hours": 14.0,
+    "is_free": false,
+    "url": "https://www.udemy.com/course/deployment-of-machine-learning-models/",
+    "rating": 4.7,
+    "prerequisites": [
+      "Machine Learning Algorithms",
+      "Docker"
+    ],
+    "additional_skills": [
+      "FastAPI",
+      "Docker",
+      "MLOps"
+    ]
+  },
+  {
+    "course_id": "dl-math-for-ml",
+    "title": "Mathematics for Machine Learning and Data Science",
+    "platform": "DeepLearning.AI",
+    "skill": "Linear Algebra & Statistics",
+    "category": "Machine Learning",
+    "description": "Master linear algebra, vector calculus, probability, and statistics specifically tailored to understand how machine learning algorithms operate.",
+    "difficulty": "Beginner",
+    "duration_hours": 12.0,
+    "is_free": true,
+    "url": "https://www.deeplearning.ai/courses/mathematics-for-machine-learning-and-data-science-specialization/",
+    "rating": 4.9,
+    "prerequisites": [
+      "High School Math"
+    ],
+    "additional_skills": [
+      "Statistics",
+      "Linear Algebra"
+    ]
+  },
+  {
+    "course_id": "dl-ml-specialization-andrew-ng",
+    "title": "Machine Learning Specialization: Supervised ML",
+    "platform": "DeepLearning.AI",
+    "skill": "Machine Learning Algorithms",
+    "category": "Machine Learning",
+    "description": "Andrew Ng's flagship program on supervised machine learning, gradient descent, logistic regression, neural networks, and decision trees.",
+    "difficulty": "Beginner",
+    "duration_hours": 15.0,
+    "is_free": true,
+    "url": "https://www.deeplearning.ai/courses/machine-learning-specialization/",
+    "rating": 4.9,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "Python",
+      "Scikit-Learn"
+    ]
+  },
+  {
+    "course_id": "fcc-ml-beginners-full",
+    "title": "Machine Learning for Beginners - Full Course",
+    "platform": "freeCodeCamp",
+    "skill": "Machine Learning Algorithms",
+    "category": "Machine Learning",
+    "description": "Full hands-on beginner course teaching fundamental algorithms, supervised vs unsupervised learning, data preprocessing, and evaluation metrics.",
+    "difficulty": "Beginner",
+    "duration_hours": 10.0,
+    "is_free": true,
+    "url": "https://www.freecodecamp.org/news/machine-learning-for-beginners-course/",
+    "rating": 4.8,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "Python",
+      "Scikit-Learn"
+    ]
+  },
+  {
+    "course_id": "fcc-mlops-production",
+    "title": "MLOps Course for Beginners: Machine Learning in Production",
+    "platform": "freeCodeCamp",
+    "skill": "MLOps",
+    "category": "Machine Learning",
+    "description": "Learn modern MLOps practices including model versioning, feature stores, continuous integration, monitoring, and automated deployment.",
+    "difficulty": "Intermediate",
+    "duration_hours": 6.5,
+    "is_free": true,
+    "url": "https://www.freecodecamp.org/news/mlops-course-for-beginners/",
+    "rating": 4.8,
+    "prerequisites": [
+      "Machine Learning Algorithms",
+      "Docker"
+    ],
+    "additional_skills": [
+      "Docker",
+      "Model Deployment"
+    ]
+  },
+  {
+    "course_id": "gcp-ai-ml-intro",
+    "title": "Introduction to AI and Machine Learning on Google Cloud",
+    "platform": "Google Cloud Skills Boost",
+    "skill": "Cloud AI Platforms",
+    "category": "Machine Learning",
+    "description": "Explore AI and machine learning capabilities on GCP including AutoML, BigQuery ML, and pre-trained Cloud AI APIs.",
+    "difficulty": "Beginner",
+    "duration_hours": 4.0,
+    "is_free": true,
+    "url": "https://www.cloudskillsboost.google/course_templates/353",
+    "rating": 4.7,
+    "prerequisites": [
+      "Cloud Fundamentals"
+    ],
+    "additional_skills": [
+      "GCP",
+      "AutoML"
+    ]
+  },
+  {
+    "course_id": "gcp-vertex-ai-pipelines",
+    "title": "Machine Learning on Google Cloud: Vertex AI",
+    "platform": "Google Cloud Skills Boost",
+    "skill": "Cloud AI Platforms",
+    "category": "Machine Learning",
+    "description": "End-to-end MLOps and model training workflows using Google Cloud Vertex AI pipelines, experiments, and model registry.",
+    "difficulty": "Intermediate",
+    "duration_hours": 8.0,
+    "is_free": true,
+    "url": "https://www.cloudskillsboost.google/course_templates/182",
+    "rating": 4.8,
+    "prerequisites": [
+      "Machine Learning Algorithms",
+      "Cloud Fundamentals"
+    ],
+    "additional_skills": [
+      "Vertex AI",
+      "MLOps"
+    ]
+  },
+  {
+    "course_id": "ms-azure-ml-intro",
+    "title": "Introduction to Machine Learning with Python and Azure",
+    "platform": "Microsoft Learn",
+    "skill": "Machine Learning Algorithms",
+    "category": "Machine Learning",
+    "description": "Understand core machine learning concepts, build predictive models in Python, and manage training on Azure Machine Learning.",
+    "difficulty": "Beginner",
+    "duration_hours": 4.5,
+    "is_free": true,
+    "url": "https://learn.microsoft.com/en-us/training/paths/intro-to-ml-with-python/",
+    "rating": 4.7,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "Azure",
+      "Python"
+    ]
+  },
+  {
+    "course_id": "ms-pytorch-deep-learning",
+    "title": "Train and Evaluate Deep Learning Models using PyTorch",
+    "platform": "Microsoft Learn",
+    "skill": "Deep Learning",
+    "category": "Machine Learning",
+    "description": "Hands-on module for neural networks, backpropagation, convolutional layers, and training optimizers using PyTorch on Azure.",
+    "difficulty": "Intermediate",
+    "duration_hours": 5.0,
+    "is_free": true,
+    "url": "https://learn.microsoft.com/en-us/training/modules/train-evaluate-deep-learn-models/",
+    "rating": 4.8,
+    "prerequisites": [
+      "Python",
+      "Linear Algebra & Statistics"
+    ],
+    "additional_skills": [
+      "PyTorch",
+      "Neural Networks"
+    ]
+  },
+  {
+    "course_id": "hf-deep-reinforcement-learning",
+    "title": "Deep Reinforcement Learning Course",
+    "platform": "Hugging Face",
+    "skill": "Deep Learning",
+    "category": "Machine Learning",
+    "description": "From Q-learning to Deep Q-Networks (DQN), Proximal Policy Optimization (PPO), and RLHF for language models with hands-on environments.",
+    "difficulty": "Advanced",
+    "duration_hours": 20.0,
+    "is_free": true,
+    "url": "https://huggingface.co/learn/deep-rl-course/unit0/introduction",
+    "rating": 4.9,
+    "prerequisites": [
+      "Python",
+      "Deep Learning"
+    ],
+    "additional_skills": [
+      "PyTorch",
+      "RLHF"
+    ]
+  },
+  {
+    "course_id": "udemy-prompt-eng-free",
+    "title": "Prompt Engineering Bootcamp for Developers",
+    "platform": "Udemy",
+    "skill": "Prompt Engineering",
+    "category": "Core AI",
+    "description": "Learn zero-shot, few-shot, Chain-of-Thought (CoT), ReAct, and system prompt architectures for production LLM systems.",
+    "difficulty": "Beginner",
+    "duration_hours": 3.0,
+    "is_free": true,
+    "url": "https://www.udemy.com/course/prompt-engineering-bootcamp-for-developers/",
+    "rating": 4.7,
+    "prerequisites": [],
+    "additional_skills": [
+      "LLMs",
+      "Generative AI"
+    ]
+  },
+  {
+    "course_id": "udemy-langchain-production",
+    "title": "LangChain & Vector Databases in Production Masterclass",
+    "platform": "Udemy",
+    "skill": "LangChain / LangGraph",
+    "category": "Core AI",
+    "description": "Build end-to-end LLM applications, retrieval pipelines, conversational memory, agents with tools, and vector database indices.",
+    "difficulty": "Intermediate",
+    "duration_hours": 12.0,
+    "is_free": false,
+    "url": "https://www.udemy.com/course/langchain-masterclass-build-rag-and-multi-agent-systems/",
+    "rating": 4.8,
+    "prerequisites": [
+      "Python",
+      "Large Language Models"
+    ],
+    "additional_skills": [
+      "LangChain",
+      "Vector Databases",
+      "Python"
+    ]
+  },
+  {
+    "course_id": "udemy-ai-a-z",
+    "title": "Artificial Intelligence A-Z 2024: Build 7 AIs",
+    "platform": "Udemy",
+    "skill": "Large Language Models",
+    "category": "Core AI",
+    "description": "Understand core AI and generative models, fine-tuning techniques, and how modern LLM foundation models are built.",
+    "difficulty": "Beginner",
+    "duration_hours": 16.0,
+    "is_free": false,
+    "url": "https://www.udemy.com/course/artificial-intelligence-az/",
+    "rating": 4.7,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "Generative AI",
+      "Python"
+    ]
+  },
+  {
+    "course_id": "fcc-langchain-langgraph-crash",
+    "title": "LangChain & LangGraph Crash Course for Beginners",
+    "platform": "freeCodeCamp",
+    "skill": "LangChain / LangGraph",
+    "category": "Core AI",
+    "description": "Practical hands-on guide to building multi-step agentic workflows, cyclical loops, tool calling, and persistent state machines.",
+    "difficulty": "Beginner",
+    "duration_hours": 4.0,
+    "is_free": true,
+    "url": "https://www.freecodecamp.org/news/langchain-langgraph-crash-course/",
+    "rating": 4.9,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "LangGraph",
+      "Python"
+    ]
+  },
+  {
+    "course_id": "fcc-vector-db-embeddings",
+    "title": "Vector Databases and Embeddings Explained",
+    "platform": "freeCodeCamp",
+    "skill": "Vector Databases",
+    "category": "Core AI",
+    "description": "Understand vector embeddings, similarity search (Cosine, Dot Product), indexing with HNSW and IVFFlat, ChromaDB, and Pinecone.",
+    "difficulty": "Beginner",
+    "duration_hours": 3.5,
+    "is_free": true,
+    "url": "https://www.freecodecamp.org/news/vector-databases-and-embeddings-course/",
+    "rating": 4.8,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "ChromaDB",
+      "Embeddings"
+    ]
+  },
+  {
+    "course_id": "ms-azure-ai-fundamentals",
+    "title": "Microsoft Certified: Azure AI Fundamentals (AI-900)",
+    "platform": "Microsoft Learn",
+    "skill": "Prompt Engineering",
+    "category": "Core AI",
+    "description": "Comprehensive grounding in artificial intelligence workloads, Azure OpenAI service, computer vision, and responsible AI.",
+    "difficulty": "Beginner",
+    "duration_hours": 6.0,
+    "is_free": true,
+    "url": "https://learn.microsoft.com/en-us/training/paths/get-started-with-artificial-intelligence-on-azure/",
+    "rating": 4.8,
+    "prerequisites": [],
+    "additional_skills": [
+      "Azure OpenAI",
+      "Generative AI"
+    ]
+  },
+  {
+    "course_id": "gcp-intro-llms",
+    "title": "Introduction to Large Language Models (Generative AI)",
+    "platform": "Google Cloud Skills Boost",
+    "skill": "Large Language Models",
+    "category": "Core AI",
+    "description": "Learn what Large Language Models (LLMs) are, the use cases where they can be deployed, and how prompt tuning improves performance.",
+    "difficulty": "Beginner",
+    "duration_hours": 2.0,
+    "is_free": true,
+    "url": "https://www.cloudskillsboost.google/course_templates/539",
+    "rating": 4.8,
+    "prerequisites": [],
+    "additional_skills": [
+      "Generative AI",
+      "LLMs"
+    ]
+  },
+  {
+    "course_id": "gcp-eval-responsible-ai",
+    "title": "Introduction to Responsible AI and Evaluation",
+    "platform": "Google Cloud Skills Boost",
+    "skill": "Evaluation & Benchmarking",
+    "category": "Core AI",
+    "description": "Learn how to evaluate generative AI applications, detect bias, benchmark factual consistency, and implement AI guardrails.",
+    "difficulty": "Beginner",
+    "duration_hours": 2.5,
+    "is_free": true,
+    "url": "https://www.cloudskillsboost.google/course_templates/554",
+    "rating": 4.7,
+    "prerequisites": [],
+    "additional_skills": [
+      "Benchmarking",
+      "AI Safety"
+    ]
+  },
+  {
+    "course_id": "udemy-data-eng-intro-free",
+    "title": "Introduction to Data Engineering & Pipelines",
+    "platform": "Udemy",
+    "skill": "ETL",
+    "category": "Data Engineering",
+    "description": "Learn core concepts of modern data engineering: data pipelines, batch vs streaming ETL, schema evolution, and pipeline orchestration.",
+    "difficulty": "Beginner",
+    "duration_hours": 3.0,
+    "is_free": true,
+    "url": "https://www.udemy.com/course/introduction-to-data-engineering-quickstart/",
+    "rating": 4.6,
+    "prerequisites": [
+      "SQL"
+    ],
+    "additional_skills": [
+      "SQL",
+      "Data Pipelines"
+    ]
+  },
+  {
+    "course_id": "udemy-data-eng-essentials",
+    "title": "Data Engineering Essentials using SQL and Python",
+    "platform": "Udemy",
+    "skill": "Data Modeling",
+    "category": "Data Engineering",
+    "description": "Build production relational data models, star schemas, snowflake schemas, and automated Python data extraction scripts.",
+    "difficulty": "Beginner",
+    "duration_hours": 16.0,
+    "is_free": false,
+    "url": "https://www.udemy.com/course/data-engineering-essentials-sql-python/",
+    "rating": 4.8,
+    "prerequisites": [
+      "SQL",
+      "Python"
+    ],
+    "additional_skills": [
+      "SQL",
+      "Data Modeling"
+    ]
+  },
+  {
+    "course_id": "fcc-data-eng-beginners",
+    "title": "Data Engineering Course for Beginners",
+    "platform": "freeCodeCamp",
+    "skill": "ETL",
+    "category": "Data Engineering",
+    "description": "Complete beginner course teaching data warehousing, SQL optimization, Docker containers for databases, and orchestrating ETL workflows.",
+    "difficulty": "Beginner",
+    "duration_hours": 8.0,
+    "is_free": true,
+    "url": "https://www.freecodecamp.org/news/data-engineering-course-for-beginners/",
+    "rating": 4.8,
+    "prerequisites": [
+      "SQL"
+    ],
+    "additional_skills": [
+      "Docker",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "course_id": "fcc-airflow-pipeline",
+    "title": "Apache Airflow Complete Pipeline Tutorial",
+    "platform": "freeCodeCamp",
+    "skill": "Apache Airflow",
+    "category": "Data Engineering",
+    "description": "Build DAGs, define task dependencies, handle sensors and operators, and schedule production data workflows with Apache Airflow.",
+    "difficulty": "Intermediate",
+    "duration_hours": 4.5,
+    "is_free": true,
+    "url": "https://www.freecodecamp.org/news/apache-airflow-complete-tutorial/",
+    "rating": 4.9,
+    "prerequisites": [
+      "Python",
+      "ETL"
+    ],
+    "additional_skills": [
+      "Airflow",
+      "Python"
+    ]
+  },
+  {
+    "course_id": "ms-fabric-data-eng",
+    "title": "Data Engineering with Microsoft Fabric",
+    "platform": "Microsoft Learn",
+    "skill": "Data Warehousing",
+    "category": "Data Engineering",
+    "description": "Learn Lakehouse architecture, OneLake, Delta tables, Spark processing, and building scalable modern data platforms.",
+    "difficulty": "Beginner",
+    "duration_hours": 6.0,
+    "is_free": true,
+    "url": "https://learn.microsoft.com/en-us/training/paths/get-started-fabric-data-engineering/",
+    "rating": 4.8,
+    "prerequisites": [
+      "SQL"
+    ],
+    "additional_skills": [
+      "Delta Lake",
+      "Spark"
+    ]
+  },
+  {
+    "course_id": "gcp-dataflow-streaming",
+    "title": "Serverless Data Processing with Google Cloud Dataflow",
+    "platform": "Google Cloud Skills Boost",
+    "skill": "ETL",
+    "category": "Data Engineering",
+    "description": "Execute streaming and batch data processing pipelines using Apache Beam and Google Cloud Dataflow with managed autoscaling.",
+    "difficulty": "Intermediate",
+    "duration_hours": 6.0,
+    "is_free": true,
+    "url": "https://www.cloudskillsboost.google/course_templates/57",
+    "rating": 4.7,
+    "prerequisites": [
+      "Python",
+      "Cloud Fundamentals"
+    ],
+    "additional_skills": [
+      "Apache Beam",
+      "GCP"
+    ]
+  },
+  {
+    "course_id": "udemy-excel-analytics-free",
+    "title": "Excel to MySQL: Analytic Techniques for Business Quickstart",
+    "platform": "Udemy",
+    "skill": "Excel",
+    "category": "Analytics",
+    "description": "Transition from Excel formulas and PivotTables to database analysis with SQL queries and business metric reporting.",
+    "difficulty": "Beginner",
+    "duration_hours": 3.0,
+    "is_free": true,
+    "url": "https://www.udemy.com/course/excel-to-mysql-analytic-techniques-quickstart/",
+    "rating": 4.6,
+    "prerequisites": [],
+    "additional_skills": [
+      "SQL",
+      "Excel"
+    ]
+  },
+  {
+    "course_id": "udemy-sql-bootcamp",
+    "title": "The Complete SQL Bootcamp: Go from Zero to Hero",
+    "platform": "Udemy",
+    "skill": "SQL",
+    "category": "Analytics",
+    "description": "Master PostgreSQL, GROUP BY aggregations, multi-table joins, subqueries, window functions, and real-world business analytics.",
+    "difficulty": "Beginner",
+    "duration_hours": 9.0,
+    "is_free": false,
+    "url": "https://www.udemy.com/course/the-complete-sql-bootcamp/",
+    "rating": 4.8,
+    "prerequisites": [],
+    "additional_skills": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "course_id": "udemy-tableau-hands-on",
+    "title": "Tableau A-Z: Hands-On Tableau Training for Data Science",
+    "platform": "Udemy",
+    "skill": "Tableau",
+    "category": "Analytics",
+    "description": "Design interactive KPI dashboards, storyboards, bar charts, heatmaps, and geographic maps with Tableau Desktop.",
+    "difficulty": "Beginner",
+    "duration_hours": 9.0,
+    "is_free": false,
+    "url": "https://www.udemy.com/course/tableau10/",
+    "rating": 4.7,
+    "prerequisites": [],
+    "additional_skills": [
+      "Data Visualization",
+      "Tableau"
+    ]
+  },
+  {
+    "course_id": "fcc-python-data-analysis",
+    "title": "Data Analysis with Python Certification",
+    "platform": "freeCodeCamp",
+    "skill": "Exploratory Data Analysis",
+    "category": "Analytics",
+    "description": "Process CSVs, clean messy data, perform exploratory data analysis, and compute summary statistics using Pandas and Matplotlib.",
+    "difficulty": "Beginner",
+    "duration_hours": 15.0,
+    "is_free": true,
+    "url": "https://www.freecodecamp.org/learn/data-analysis-with-python/",
+    "rating": 4.9,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "Pandas",
+      "Matplotlib"
+    ]
+  },
+  {
+    "course_id": "fcc-power-bi-full",
+    "title": "Power BI Full Course - Learn Power BI in 4 Hours",
+    "platform": "freeCodeCamp",
+    "skill": "Power BI",
+    "category": "Analytics",
+    "description": "Complete beginner tutorial covering Power Query data import, DAX measures, data modeling, and designing executive business reports.",
+    "difficulty": "Beginner",
+    "duration_hours": 4.0,
+    "is_free": true,
+    "url": "https://www.freecodecamp.org/news/learn-power-bi-full-course/",
+    "rating": 4.8,
+    "prerequisites": [],
+    "additional_skills": [
+      "DAX",
+      "Data Visualization"
+    ]
+  },
+  {
+    "course_id": "gcp-bigquery-analytics",
+    "title": "Data Analytics on Google Cloud with BigQuery",
+    "platform": "Google Cloud Skills Boost",
+    "skill": "SQL",
+    "category": "Analytics",
+    "description": "Analyze multi-terabyte datasets using ANSI SQL in BigQuery, optimize query costs, and build Looker Studio dashboards.",
+    "difficulty": "Beginner",
+    "duration_hours": 5.0,
+    "is_free": true,
+    "url": "https://www.cloudskillsboost.google/course_templates/5",
+    "rating": 4.7,
+    "prerequisites": [
+      "SQL"
+    ],
+    "additional_skills": [
+      "BigQuery",
+      "Looker Studio"
+    ]
+  },
+  {
+    "course_id": "udemy-git-free",
+    "title": "Git & GitHub - The Practical Guide",
+    "platform": "Udemy",
+    "skill": "Git",
+    "category": "Backend & DevOps",
+    "description": "Master Git version control, branching, rebasing, merge conflicts, pull requests, and collaborative repository workflows on GitHub.",
+    "difficulty": "Beginner",
+    "duration_hours": 3.0,
+    "is_free": true,
+    "url": "https://www.udemy.com/course/git-and-github-the-practical-guide/",
+    "rating": 4.7,
+    "prerequisites": [],
+    "additional_skills": [
+      "GitHub",
+      "Version Control"
+    ]
+  },
+  {
+    "course_id": "udemy-docker-k8s-guide",
+    "title": "Docker & Kubernetes: The Practical Guide",
+    "platform": "Udemy",
+    "skill": "Docker",
+    "category": "Backend & DevOps",
+    "description": "Learn Docker containerization from ground zero, Dockerfiles, multi-stage builds, Docker Compose, and Kubernetes orchestration.",
+    "difficulty": "Beginner",
+    "duration_hours": 23.0,
+    "is_free": false,
+    "url": "https://www.udemy.com/course/docker-kubernetes-the-practical-guide/",
+    "rating": 4.9,
+    "prerequisites": [],
+    "additional_skills": [
+      "Kubernetes",
+      "DevOps"
+    ]
+  },
+  {
+    "course_id": "udemy-fastapi-course",
+    "title": "FastAPI - The Complete Course 2024 (Beginner + Advanced)",
+    "platform": "Udemy",
+    "skill": "FastAPI",
+    "category": "Backend & DevOps",
+    "description": "Build high-performance REST APIs with Python, Pydantic validation, async/await endpoints, SQLModel/SQLAlchemy, and JWT auth.",
+    "difficulty": "Beginner",
+    "duration_hours": 15.0,
+    "is_free": false,
+    "url": "https://www.udemy.com/course/fastapi-the-complete-course/",
+    "rating": 4.8,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "REST APIs",
+      "Pydantic",
+      "Python"
+    ]
+  },
+  {
+    "course_id": "fcc-fastapi-beginners",
+    "title": "FastAPI Course for Beginners - Python Web APIs",
+    "platform": "freeCodeCamp",
+    "skill": "FastAPI",
+    "category": "Backend & DevOps",
+    "description": "Hands-on guide to building REST APIs with FastAPI, routing, query parameters, path operations, and database integration.",
+    "difficulty": "Beginner",
+    "duration_hours": 5.5,
+    "is_free": true,
+    "url": "https://www.freecodecamp.org/news/fastapi-course-for-beginners/",
+    "rating": 4.9,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "REST APIs",
+      "Python"
+    ]
+  },
+  {
+    "course_id": "ms-docker-intro",
+    "title": "Develop, Test, and Deploy Applications with Docker Containers",
+    "platform": "Microsoft Learn",
+    "skill": "Docker",
+    "category": "Backend & DevOps",
+    "description": "Create container images, run local containers, manage environment variables and ports, and push to container registries.",
+    "difficulty": "Beginner",
+    "duration_hours": 3.5,
+    "is_free": true,
+    "url": "https://learn.microsoft.com/en-us/training/modules/intro-to-docker-containers/",
+    "rating": 4.7,
+    "prerequisites": [],
+    "additional_skills": [
+      "Containers",
+      "DevOps"
+    ]
+  },
+  {
+    "course_id": "gcp-cloud-fundamentals",
+    "title": "Google Cloud Fundamentals: Core Infrastructure",
+    "platform": "Google Cloud Skills Boost",
+    "skill": "Cloud Fundamentals",
+    "category": "Backend & DevOps",
+    "description": "Learn the basics of cloud computing: Compute Engine VMs, Cloud Storage buckets, Identity and Access Management (IAM), and networking.",
+    "difficulty": "Beginner",
+    "duration_hours": 6.0,
+    "is_free": true,
+    "url": "https://www.cloudskillsboost.google/course_templates/60",
+    "rating": 4.7,
+    "prerequisites": [],
+    "additional_skills": [
+      "Cloud Fundamentals",
+      "Networking"
+    ]
+  },
+  {
+    "course_id": "udemy-python-absolute-free",
+    "title": "Python for Absolute Beginners",
+    "platform": "Udemy",
+    "skill": "Python",
+    "category": "Foundational Programming",
+    "description": "Step-by-step introduction to programming variables, control flow, loops, functions, lists, dictionaries, and file I/O in Python.",
+    "difficulty": "Beginner",
+    "duration_hours": 3.5,
+    "is_free": true,
+    "url": "https://www.udemy.com/course/python-for-absolute-beginners-free/",
+    "rating": 4.6,
+    "prerequisites": [],
+    "additional_skills": [
+      "Python",
+      "Programming Basics"
+    ]
+  },
+  {
+    "course_id": "udemy-automate-boring-stuff",
+    "title": "Automate the Boring Stuff with Python Programming",
+    "platform": "Udemy",
+    "skill": "Python",
+    "category": "Foundational Programming",
+    "description": "The world's most practical Python course for automating everyday tasks, web scraping, spreadsheet manipulation, and file handling.",
+    "difficulty": "Beginner",
+    "duration_hours": 9.5,
+    "is_free": false,
+    "url": "https://www.udemy.com/course/automate/",
+    "rating": 4.8,
+    "prerequisites": [],
+    "additional_skills": [
+      "Python",
+      "Automation"
+    ]
+  },
+  {
+    "course_id": "ms-python-first-steps",
+    "title": "Take Your First Steps with Python",
+    "platform": "Microsoft Learn",
+    "skill": "Python",
+    "category": "Foundational Programming",
+    "description": "Interactive browser-based tutorial covering core Python language syntax, conditional statements, lists, mathematical operations, and functions.",
+    "difficulty": "Beginner",
+    "duration_hours": 4.0,
+    "is_free": true,
+    "url": "https://learn.microsoft.com/en-us/training/paths/python-first-steps/",
+    "rating": 4.8,
+    "prerequisites": [],
+    "additional_skills": [
+      "Python"
+    ]
+  },
+  {
+    "course_id": "gcp-python-crash-course",
+    "title": "Google Crash Course on Python",
+    "platform": "Google Cloud Skills Boost",
+    "skill": "Python",
+    "category": "Foundational Programming",
+    "description": "Google's official foundational Python course teaching functions, loops, strings, lists, dictionaries, and object-oriented programming.",
+    "difficulty": "Beginner",
+    "duration_hours": 8.0,
+    "is_free": true,
+    "url": "https://www.cloudskillsboost.google/course_templates/3",
+    "rating": 4.8,
+    "prerequisites": [],
+    "additional_skills": [
+      "Python",
+      "OOP"
+    ]
+  },
+  {
+    "course_id": "dl-data-analytics-viz",
+    "title": "Data Visualization & Dashboards for Decision Making",
+    "platform": "DeepLearning.AI",
+    "skill": "Data Visualization",
+    "category": "Analytics",
+    "description": "Learn to tell compelling visual stories with data, design clean multi-metric dashboards, and communicate technical insights to business stakeholders.",
+    "difficulty": "Beginner",
+    "duration_hours": 3.0,
+    "is_free": true,
+    "url": "https://www.deeplearning.ai/short-courses/",
+    "rating": 4.8,
+    "prerequisites": [],
+    "additional_skills": [
+      "Data Visualization",
+      "Analytics"
+    ]
+  },
+  {
+    "course_id": "dl-chatgpt-api-systems",
+    "title": "Building Systems with the ChatGPT API",
+    "platform": "DeepLearning.AI",
+    "skill": "Large Language Models",
+    "category": "Core AI",
+    "description": "Automate multi-step workflows, build chains of prompts, handle guardrails and input moderation, and integrate with external APIs.",
+    "difficulty": "Beginner",
+    "duration_hours": 2.5,
+    "is_free": true,
+    "url": "https://www.deeplearning.ai/short-courses/building-systems-with-chatgpt/",
+    "rating": 4.9,
+    "prerequisites": [
+      "Python"
+    ],
+    "additional_skills": [
+      "Prompt Engineering",
+      "Python"
+    ]
+  },
+  {
+    "course_id": "hf-audio-transformers",
+    "title": "Audio Processing with Transformers",
+    "platform": "Hugging Face",
+    "skill": "Deep Learning",
+    "category": "Machine Learning",
+    "description": "Learn audio classification, speech recognition (Whisper), speech synthesis, and audio generation using Hugging Face Transformers.",
+    "difficulty": "Intermediate",
+    "duration_hours": 12.0,
+    "is_free": true,
+    "url": "https://huggingface.co/learn/audio-course/chapter0/introduction",
+    "rating": 4.9,
+    "prerequisites": [
+      "Python",
+      "Deep Learning"
+    ],
+    "additional_skills": [
+      "Whisper",
+      "PyTorch"
+    ]
+  },
+  {
+    "course_id": "dl-ai-for-everyone",
+    "title": "AI for Everyone by Andrew Ng",
+    "platform": "DeepLearning.AI",
+    "skill": "Cloud Fundamentals",
+    "category": "Backend & DevOps",
+    "description": "Understand what AI can and cannot do, navigate AI terminology, engineer generative AI workflows, and build an enterprise AI roadmap.",
+    "difficulty": "Beginner",
+    "duration_hours": 6.0,
+    "is_free": true,
+    "url": "https://www.deeplearning.ai/courses/ai-for-everyone/",
+    "rating": 4.9,
+    "prerequisites": [],
+    "additional_skills": [
+      "AI Strategy",
+      "DevOps"
+    ]
+  },
+  {
+    "course_id": "dl-data-eng-mlops",
+    "title": "Data Engineering for Production Machine Learning",
+    "platform": "DeepLearning.AI",
+    "skill": "ETL",
+    "category": "Data Engineering",
+    "description": "Design data pipelines, feature stores, data validation (TFX), data drifting detection, and feature engineering for production ML.",
+    "difficulty": "Intermediate",
+    "duration_hours": 10.0,
+    "is_free": true,
+    "url": "https://www.deeplearning.ai/courses/machine-learning-engineering-for-production-specialization/",
+    "rating": 4.8,
+    "prerequisites": [
+      "Python",
+      "Machine Learning Algorithms"
+    ],
+    "additional_skills": [
+      "Data Pipelines",
+      "MLOps"
+    ]
+  }
+]

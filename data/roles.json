@@ -1,0 +1,187 @@
+{
+  "Data Engineer": {
+    "core_skills": [
+      "Python",
+      "SQL",
+      "Data Modeling",
+      "ETL",
+      "Apache Spark",
+      "Data Warehousing"
+    ],
+    "additional_skills": [
+      "Apache Airflow",
+      "Cloud Fundamentals",
+      "Docker",
+      "Git"
+    ],
+    "learning_order": [
+      "Python",
+      "SQL",
+      "Data Modeling",
+      "ETL",
+      "Apache Spark",
+      "Data Warehousing",
+      "Apache Airflow",
+      "Cloud Fundamentals",
+      "Docker",
+      "Git"
+    ],
+    "skill_dependencies": {
+      "Data Modeling": ["SQL"],
+      "ETL": ["Python", "SQL", "Data Modeling"],
+      "Apache Spark": ["Python", "SQL", "ETL"],
+      "Data Warehousing": ["SQL", "Data Modeling", "ETL"],
+      "Apache Airflow": ["Python", "ETL"],
+      "Cloud Fundamentals": ["Data Warehousing", "ETL"],
+      "Docker": ["Python"]
+    }
+  },
+  "Data Analyst": {
+    "core_skills": [
+      "SQL",
+      "Excel",
+      "Python",
+      "Data Visualization",
+      "Exploratory Data Analysis",
+      "Statistics"
+    ],
+    "additional_skills": [
+      "Power BI / Tableau",
+      "Business Metrics",
+      "Git",
+      "A/B Testing"
+    ],
+    "learning_order": [
+      "Excel",
+      "SQL",
+      "Statistics",
+      "Python",
+      "Exploratory Data Analysis",
+      "Data Visualization",
+      "Power BI / Tableau",
+      "Business Metrics",
+      "A/B Testing",
+      "Git"
+    ],
+    "skill_dependencies": {
+      "Python": ["Excel"],
+      "Exploratory Data Analysis": ["Python", "Statistics", "SQL"],
+      "Data Visualization": ["SQL", "Exploratory Data Analysis"],
+      "Power BI / Tableau": ["SQL", "Data Visualization"],
+      "Business Metrics": ["Excel", "SQL"],
+      "A/B Testing": ["Statistics", "Python"]
+    }
+  },
+  "ML Engineer": {
+    "core_skills": [
+      "Python",
+      "Linear Algebra & Statistics",
+      "Machine Learning Algorithms",
+      "Deep Learning",
+      "Model Deployment",
+      "MLOps"
+    ],
+    "additional_skills": [
+      "FastAPI",
+      "Docker",
+      "Cloud AI Platforms",
+      "Git"
+    ],
+    "learning_order": [
+      "Python",
+      "Linear Algebra & Statistics",
+      "Machine Learning Algorithms",
+      "Deep Learning",
+      "FastAPI",
+      "Model Deployment",
+      "Docker",
+      "MLOps",
+      "Cloud AI Platforms",
+      "Git"
+    ],
+    "skill_dependencies": {
+      "Machine Learning Algorithms": ["Python", "Linear Algebra & Statistics"],
+      "Deep Learning": ["Python", "Machine Learning Algorithms"],
+      "FastAPI": ["Python"],
+      "Model Deployment": ["Python", "Machine Learning Algorithms", "FastAPI"],
+      "Docker": ["Python"],
+      "MLOps": ["Model Deployment", "Docker", "Git"],
+      "Cloud AI Platforms": ["Model Deployment", "MLOps"]
+    }
+  },
+  "Backend Developer": {
+    "core_skills": [
+      "Python",
+      "Data Structures & Algorithms",
+      "SQL",
+      "Database Design",
+      "REST APIs",
+      "Authentication & Security"
+    ],
+    "additional_skills": [
+      "Redis / Caching",
+      "Docker",
+      "Git",
+      "CI/CD"
+    ],
+    "learning_order": [
+      "Python",
+      "Data Structures & Algorithms",
+      "SQL",
+      "Database Design",
+      "REST APIs",
+      "Authentication & Security",
+      "Redis / Caching",
+      "Docker",
+      "Git",
+      "CI/CD"
+    ],
+    "skill_dependencies": {
+      "Data Structures & Algorithms": ["Python"],
+      "Database Design": ["SQL"],
+      "REST APIs": ["Python", "Database Design"],
+      "Authentication & Security": ["REST APIs"],
+      "Redis / Caching": ["Database Design", "REST APIs"],
+      "Docker": ["Python"],
+      "CI/CD": ["Docker", "Git"]
+    }
+  },
+  "AI Engineer": {
+    "core_skills": [
+      "Python",
+      "Prompt Engineering",
+      "Large Language Models",
+      "RAG Systems",
+      "Vector Databases",
+      "LangChain / LangGraph"
+    ],
+    "additional_skills": [
+      "API Integration",
+      "Evaluation & Benchmarking",
+      "Docker",
+      "Git"
+    ],
+    "learning_order": [
+      "Python",
+      "API Integration",
+      "Prompt Engineering",
+      "Large Language Models",
+      "Vector Databases",
+      "RAG Systems",
+      "LangChain / LangGraph",
+      "Evaluation & Benchmarking",
+      "Docker",
+      "Git"
+    ],
+    "skill_dependencies": {
+      "API Integration": ["Python"],
+      "Prompt Engineering": ["Python"],
+      "Large Language Models": ["Prompt Engineering", "API Integration"],
+      "Vector Databases": ["Python"],
+      "RAG Systems": ["Large Language Models", "Vector Databases"],
+      "LangChain / LangGraph": ["RAG Systems", "Large Language Models"],
+      "Evaluation & Benchmarking": ["LangChain / LangGraph"],
+      "Docker": ["Python"]
+    }
+  }
+}

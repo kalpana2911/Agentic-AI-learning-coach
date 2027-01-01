@@ -1,0 +1,429 @@
+{
+  "resources": [
+    {
+      "resource_id": "python_001",
+      "skill": "Python",
+      "title": "Official Python 3 Tutorial & Core Concepts",
+      "description": "Comprehensive guide covering Python data structures, functions, control flow, modules, and OOP.",
+      "resource_type": "documentation",
+      "url": "https://docs.python.org/3/tutorial/",
+      "difficulty": "Easy",
+      "learner_level": ["Fresher", "Beginner", "Junior"],
+      "estimated_minutes": 45,
+      "learning_objectives": [
+        "Master Python data types, lists, dictionaries, and sets",
+        "Write modular functions and lambda expressions",
+        "Implement object-oriented programming principles in Python"
+      ],
+      "prerequisites": []
+    },
+    {
+      "resource_id": "python_002",
+      "skill": "Python",
+      "title": "Real Python: Advanced Python Exercises & Best Practices",
+      "description": "Interactive exercises for generators, decorators, context managers, and memory optimization.",
+      "resource_type": "practice",
+      "url": "https://realpython.com/",
+      "difficulty": "Medium",
+      "learner_level": ["Junior", "Mid-Level", "Senior"],
+      "estimated_minutes": 35,
+      "learning_objectives": [
+        "Implement custom decorators and context managers",
+        "Optimize memory usage with iterators and generators",
+        "Write Pythonic and performant production code"
+      ],
+      "prerequisites": ["Python"]
+    },
+    {
+      "resource_id": "sql_001",
+      "skill": "SQL",
+      "title": "SQLZoo Interactive SQL Practice & Queries",
+      "description": "Hands-on interactive tutorial from basic SELECT queries to multi-table JOINs and aggregations.",
+      "resource_type": "practice",
+      "url": "https://sqlzoo.net/",
+      "difficulty": "Easy",
+      "learner_level": ["Fresher", "Beginner", "Junior"],
+      "estimated_minutes": 30,
+      "learning_objectives": [
+        "Execute SELECT, WHERE, GROUP BY, and HAVING queries",
+        "Perform INNER, LEFT, RIGHT, and FULL OUTER JOINs",
+        "Apply aggregate functions (SUM, AVG, COUNT, MAX, MIN)"
+      ],
+      "prerequisites": []
+    },
+    {
+      "resource_id": "sql_002",
+      "skill": "SQL",
+      "title": "PostgreSQL Advanced Window Functions & CTEs Guide",
+      "description": "Deep dive into analytical SQL, window frames, CTEs, indexing, and query plan optimization.",
+      "resource_type": "documentation",
+      "url": "https://www.postgresql.org/docs/current/tutorial-window.html",
+      "difficulty": "Medium",
+      "learner_level": ["Junior", "Mid-Level", "Senior"],
+      "estimated_minutes": 40,
+      "learning_objectives": [
+        "Write complex Window Functions (ROW_NUMBER, RANK, DENSE_RANK, LAG, LEAD)",
+        "Structure queries with Common Table Expressions (CTEs)",
+        "Analyze EXPLAIN execution plans for query tuning"
+      ],
+      "prerequisites": ["SQL"]
+    },
+    {
+      "resource_id": "data_modeling_001",
+      "skill": "Data Modeling",
+      "title": "Relational & Dimensional Data Modeling Principles",
+      "description": "Foundational guide on normalization (1NF, 2NF, 3NF), entity-relationship modeling, and relational integrity.",
+      "resource_type": "tutorial",
+      "url": "https://www.guru99.com/database-normalization.html",
+      "difficulty": "Easy",
+      "learner_level": ["Fresher", "Beginner", "Junior"],
+      "estimated_minutes": 30,
+      "learning_objectives": [
+        "Understand Third Normal Form (3NF) relational design",
+        "Design Entity-Relationship Diagrams (ERD)",
+        "Define primary keys, foreign keys, and referential constraints"
+      ],
+      "prerequisites": ["SQL"]
+    },
+    {
+      "resource_id": "data_modeling_002",
+      "skill": "Data Modeling",
+      "title": "Dimensional Modeling: Kimball Star & Snowflake Schemas",
+      "description": "Industry standard methodologies for designing analytical data marts, fact tables, and dimension tables.",
+      "resource_type": "documentation",
+      "url": "https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/",
+      "difficulty": "Medium",
+      "learner_level": ["Junior", "Mid-Level", "Senior"],
+      "estimated_minutes": 45,
+      "learning_objectives": [
+        "Design Fact tables (Transaction, Periodic Snapshot, Accumulating)",
+        "Implement Conformed Dimensions and Star Schemas",
+        "Handle Slowly Changing Dimensions (SCD Type 1, 2, 3)"
+      ],
+      "prerequisites": ["SQL", "Data Modeling"]
+    },
+    {
+      "resource_id": "etl_001",
+      "skill": "ETL",
+      "title": "Building Production Data Pipelines & ETL Foundations",
+      "description": "Learn Extract, Transform, Load architecture, batch vs streaming pipelines, and schema validation.",
+      "resource_type": "tutorial",
+      "url": "https://www.redhat.com/en/topics/integration/what-is-etl",
+      "difficulty": "Easy",
+      "learner_level": ["Fresher", "Beginner", "Junior"],
+      "estimated_minutes": 30,
+      "learning_objectives": [
+        "Understand ETL vs ELT paradigms and ingestion patterns",
+        "Implement data extraction from APIs, files, and databases",
+        "Validate data quality and handle malformed records"
+      ],
+      "prerequisites": ["Python", "SQL"]
+    },
+    {
+      "resource_id": "etl_002",
+      "skill": "ETL",
+      "title": "Modern ELT & Pipeline Transformation with dbt",
+      "description": "Hands-on guide to automated SQL transformations, modular pipelines, testing, and documentation.",
+      "resource_type": "practice",
+      "url": "https://docs.getdbt.com/docs/build/projects",
+      "difficulty": "Medium",
+      "learner_level": ["Junior", "Mid-Level", "Senior"],
+      "estimated_minutes": 40,
+      "learning_objectives": [
+        "Build modular data transformation DAGs using dbt",
+        "Implement automated schema and data quality tests",
+        "Manage idempotent data pipeline runs"
+      ],
+      "prerequisites": ["Python", "SQL", "Data Modeling"]
+    },
+    {
+      "resource_id": "spark_001",
+      "skill": "Apache Spark",
+      "title": "Apache Spark Core Architecture & Fundamentals",
+      "description": "Official documentation covering Spark execution architecture, Driver, Executors, Cluster Managers, and RDDs.",
+      "resource_type": "documentation",
+      "url": "https://spark.apache.org/docs/latest/cluster-overview.html",
+      "difficulty": "Easy",
+      "learner_level": ["Fresher", "Beginner", "Junior"],
+      "estimated_minutes": 35,
+      "learning_objectives": [
+        "Understand Spark cluster architecture (Driver, Worker, Executor)",
+        "Differentiate between Transformations and Actions in Spark",
+        "Understand lazy evaluation and DAG scheduling"
+      ],
+      "prerequisites": ["Python", "SQL", "ETL"]
+    },
+    {
+      "resource_id": "spark_002",
+      "skill": "Apache Spark",
+      "title": "PySpark DataFrames & Spark SQL Hands-on Guide",
+      "description": "Practical tutorial for large-scale data manipulation, filtering, aggregation, and joins using PySpark DataFrames.",
+      "resource_type": "tutorial",
+      "url": "https://spark.apache.org/docs/latest/api/python/getting_started/quickstart_df.html",
+      "difficulty": "Medium",
+      "learner_level": ["Junior", "Mid-Level"],
+      "estimated_minutes": 40,
+      "learning_objectives": [
+        "Read and write data using PySpark (Parquet, CSV, JSON)",
+        "Perform filtering, groupBy, joins, and windowing in PySpark",
+        "Execute Spark SQL queries against distributed DataFrames"
+      ],
+      "prerequisites": ["Python", "SQL", "ETL"]
+    },
+    {
+      "resource_id": "spark_003",
+      "skill": "Apache Spark",
+      "title": "Spark Optimization & Performance Tuning Lab",
+      "description": "Advanced guide to resolving data skew, tuning memory partitions, caching strategies, and broadcast joins.",
+      "resource_type": "project",
+      "url": "https://spark.apache.org/docs/latest/tuning.html",
+      "difficulty": "Hard",
+      "learner_level": ["Mid-Level", "Senior"],
+      "estimated_minutes": 50,
+      "learning_objectives": [
+        "Diagnose bottlenecks using the Spark Web UI",
+        "Optimize shuffle operations and repartitioning strategies",
+        "Implement Broadcast Joins and Adaptive Query Execution (AQE)"
+      ],
+      "prerequisites": ["Python", "SQL", "ETL", "Apache Spark"]
+    },
+    {
+      "resource_id": "dw_001",
+      "skill": "Data Warehousing",
+      "title": "Cloud Data Warehousing Architecture Fundamentals",
+      "description": "Overview of modern data warehouse architecture, columnar storage, MPP systems, and data staging.",
+      "resource_type": "tutorial",
+      "url": "https://cloud.google.com/learn/what-is-a-data-warehouse",
+      "difficulty": "Easy",
+      "learner_level": ["Fresher", "Beginner", "Junior"],
+      "estimated_minutes": 30,
+      "learning_objectives": [
+        "Understand modern Cloud Data Warehouse architecture (Snowflake/BigQuery)",
+        "Differentiate OLTP row storage vs OLAP columnar storage",
+        "Learn data lakehouse and data staging concepts"
+      ],
+      "prerequisites": ["SQL", "Data Modeling"]
+    },
+    {
+      "resource_id": "dw_002",
+      "skill": "Data Warehousing",
+      "title": "Snowflake & BigQuery Dimensional Modeling & Partitioning",
+      "description": "In-depth guide to table clustering, partitioning, micro-partitions, time travel, and zero-copy cloning.",
+      "resource_type": "documentation",
+      "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions",
+      "difficulty": "Medium",
+      "learner_level": ["Junior", "Mid-Level", "Senior"],
+      "estimated_minutes": 35,
+      "learning_objectives": [
+        "Design clustered and partitioned analytical tables",
+        "Implement surrogate keys and dimension lookups",
+        "Leverage Time Travel and zero-copy clones for recovery"
+      ],
+      "prerequisites": ["SQL", "Data Modeling", "ETL"]
+    },
+    {
+      "resource_id": "dw_003",
+      "skill": "Data Warehousing",
+      "title": "End-to-End Enterprise Data Warehouse Project",
+      "description": "Hands-on project building an end-to-end analytical warehouse from raw staging to marts.",
+      "resource_type": "project",
+      "url": "https://github.com/dbt-labs/jaffle_shop",
+      "difficulty": "Hard",
+      "learner_level": ["Mid-Level", "Senior"],
+      "estimated_minutes": 55,
+      "learning_objectives": [
+        "Build multi-layered staging, intermediate, and marts tables",
+        "Implement incremental model builds in data warehouses",
+        "Configure automated testing and role-based access control"
+      ],
+      "prerequisites": ["SQL", "Data Modeling", "ETL", "Data Warehousing"]
+    },
+    {
+      "resource_id": "airflow_001",
+      "skill": "Apache Airflow",
+      "title": "Apache Airflow Core Concepts & DAG Authoring",
+      "description": "Learn Airflow DAG authoring, task dependencies, operators, sensors, and execution schedules.",
+      "resource_type": "documentation",
+      "url": "https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/index.html",
+      "difficulty": "Medium",
+      "learner_level": ["Fresher", "Junior", "Mid-Level"],
+      "estimated_minutes": 35,
+      "learning_objectives": [
+        "Write Python DAGs with task dependencies (>> / <<)",
+        "Use PythonOperator, BashOperator, and SQLOperators",
+        "Configure CRON scheduling, catchup, and backfills"
+      ],
+      "prerequisites": ["Python", "ETL"]
+    },
+    {
+      "resource_id": "docker_001",
+      "skill": "Docker",
+      "title": "Docker Containerization Essentials for Developers",
+      "description": "Official guide to Dockerfiles, container lifecycles, port mapping, environment variables, and Docker Compose.",
+      "resource_type": "tutorial",
+      "url": "https://docs.docker.com/get-started/",
+      "difficulty": "Easy",
+      "learner_level": ["Fresher", "Junior", "Mid-Level"],
+      "estimated_minutes": 30,
+      "learning_objectives": [
+        "Write multi-stage Dockerfiles for Python applications",
+        "Manage container lifecycle (build, run, stop, rm)",
+        "Orchestrate multi-container setups with Docker Compose"
+      ],
+      "prerequisites": ["Python"]
+    },
+    {
+      "resource_id": "git_001",
+      "skill": "Git",
+      "title": "Learn Git Branching & Collaborative Workflows",
+      "description": "Interactive visual tool to master Git branching, merging, rebasing, and cherry-picking.",
+      "resource_type": "practice",
+      "url": "https://learngitbranching.js.org/",
+      "difficulty": "Easy",
+      "learner_level": ["Fresher", "Beginner", "Junior"],
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Master git commits, branch creation, and merging",
+        "Resolve merge conflicts cleanly",
+        "Understand git rebase, reset, and remote tracking"
+      ],
+      "prerequisites": []
+    },
+    {
+      "resource_id": "cloud_001",
+      "skill": "Cloud Fundamentals",
+      "title": "AWS Cloud Practitioner & Data Services Overview",
+      "description": "Guide to cloud storage (S3), compute (EC2, Lambda), IAM security, and managed database services.",
+      "resource_type": "tutorial",
+      "url": "https://aws.amazon.com/getting-started/hands-on/",
+      "difficulty": "Easy",
+      "learner_level": ["Fresher", "Junior", "Mid-Level"],
+      "estimated_minutes": 35,
+      "learning_objectives": [
+        "Configure AWS S3 bucket storage and lifecycle policies",
+        "Understand serverless compute with AWS Lambda",
+        "Set up IAM roles, policies, and secure access credentials"
+      ],
+      "prerequisites": []
+    },
+    {
+      "resource_id": "ml_001",
+      "skill": "Machine Learning Algorithms",
+      "title": "Scikit-Learn Machine Learning Foundations & Pipelines",
+      "description": "Official tutorial covering supervised and unsupervised learning, feature scaling, cross-validation, and metrics.",
+      "resource_type": "documentation",
+      "url": "https://scikit-learn.org/stable/tutorial/basic/tutorial.html",
+      "difficulty": "Medium",
+      "learner_level": ["Fresher", "Junior", "Mid-Level"],
+      "estimated_minutes": 45,
+      "learning_objectives": [
+        "Implement Regression, Classification, and Clustering models",
+        "Build scikit-learn preprocessing and modeling Pipelines",
+        "Evaluate models using Precision, Recall, F1, and ROC-AUC"
+      ],
+      "prerequisites": ["Python", "Linear Algebra & Statistics"]
+    },
+    {
+      "resource_id": "llm_001",
+      "skill": "Large Language Models",
+      "title": "Large Language Models & Prompt Engineering Guide",
+      "description": "Guide to zero-shot, few-shot prompting, chain-of-thought, tokenization, and temperature tuning.",
+      "resource_type": "documentation",
+      "url": "https://www.promptingguide.ai/",
+      "difficulty": "Easy",
+      "learner_level": ["Fresher", "Junior", "Mid-Level"],
+      "estimated_minutes": 30,
+      "learning_objectives": [
+        "Apply Zero-shot, Few-shot, and Chain-of-Thought prompting",
+        "Understand tokenization, temperature, and context windows",
+        "Prevent hallucinations using grounding techniques"
+      ],
+      "prerequisites": ["Python"]
+    },
+    {
+      "resource_id": "rag_001",
+      "skill": "RAG Systems",
+      "title": "Retrieval-Augmented Generation (RAG) Architecture",
+      "description": "Comprehensive guide to document chunking, embeddings, vector retrieval, and context augmentation.",
+      "resource_type": "tutorial",
+      "url": "https://docs.langchain.com/docs/tutorials/rag",
+      "difficulty": "Medium",
+      "learner_level": ["Junior", "Mid-Level", "Senior"],
+      "estimated_minutes": 40,
+      "learning_objectives": [
+        "Implement document loading and text chunking strategies",
+        "Generate vector embeddings and store in vector databases",
+        "Build similarity search and context-augmented answer generation"
+      ],
+      "prerequisites": ["Python", "Large Language Models", "Vector Databases"]
+    },
+    {
+      "resource_id": "langchain_001",
+      "skill": "LangChain / LangGraph",
+      "title": "LangGraph: Multi-Agent Workflows & State Management",
+      "description": "Official guide to building stateful multi-agent workflows, cyclic graphs, conditional routing, and tools.",
+      "resource_type": "documentation",
+      "url": "https://langchain-ai.github.io/langgraph/",
+      "difficulty": "Medium",
+      "learner_level": ["Junior", "Mid-Level", "Senior"],
+      "estimated_minutes": 45,
+      "learning_objectives": [
+        "Define TypedDict state schemas for agent workflows",
+        "Implement LangGraph nodes, edges, and conditional routers",
+        "Integrate tool calling with LLM decision loops"
+      ],
+      "prerequisites": ["Python", "Large Language Models"]
+    },
+    {
+      "resource_id": "fastapi_001",
+      "skill": "FastAPI",
+      "title": "FastAPI Tutorial - User Guide & Async Endpoints",
+      "description": "Complete tutorial on building high-performance REST APIs with Pydantic validation, dependency injection, and OpenAPI.",
+      "resource_type": "documentation",
+      "url": "https://fastapi.tiangolo.com/tutorial/",
+      "difficulty": "Easy",
+      "learner_level": ["Fresher", "Junior", "Mid-Level"],
+      "estimated_minutes": 30,
+      "learning_objectives": [
+        "Define typed request and response schemas with Pydantic",
+        "Build async REST endpoints with query and path parameters",
+        "Implement dependency injection for database connections"
+      ],
+      "prerequisites": ["Python"]
+    },
+    {
+      "resource_id": "stats_001",
+      "skill": "Statistics",
+      "title": "Applied Statistical Inference & Hypothesis Testing",
+      "description": "Practical guide to probability distributions, confidence intervals, p-values, t-tests, and hypothesis testing.",
+      "resource_type": "tutorial",
+      "url": "https://www.statlearning.com/",
+      "difficulty": "Medium",
+      "learner_level": ["Fresher", "Junior", "Mid-Level"],
+      "estimated_minutes": 35,
+      "learning_objectives": [
+        "Compute descriptive and inferential statistics in Python",
+        "Conduct two-sample t-tests and Chi-Square tests",
+        "Interpret p-values, Type I/II errors, and statistical significance"
+      ],
+      "prerequisites": ["Python"]
+    },
+    {
+      "resource_id": "viz_001",
+      "skill": "Data Visualization",
+      "title": "Effective Data Visualization with Seaborn & Plotly",
+      "description": "Tutorial on crafting insightful distribution, correlation, time-series, and interactive charts.",
+      "resource_type": "practice",
+      "url": "https://seaborn.pydata.org/tutorial.html",
+      "difficulty": "Easy",
+      "learner_level": ["Fresher", "Beginner", "Junior"],
+      "estimated_minutes": 25,
+      "learning_objectives": [
+        "Choose appropriate charts for distributions vs comparisons",
+        "Build heatmaps, boxplots, and scatter plots in Seaborn",
+        "Create interactive dashboards with Plotly"
+      ],
+      "prerequisites": ["Python"]
+    }
+  ]
+}

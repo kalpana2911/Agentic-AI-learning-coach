@@ -1,0 +1,12 @@
+streamlit
+langgraph
+langchain
+langchain-openai
+pydantic
+python-dotenv
+mcp>=1.0.0,<2.0.0
+plotly
+reportlab
+pypdf
+python-docx
+gTTS
